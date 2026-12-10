@@ -22,10 +22,12 @@ I'm passionate about exploring data, discovering meaningful insights, and creati
 ### 📜 Certifications
 
 - Python for Data Analysis – Simplilearn SkillUp
+- SQL for Data Analysis -  Simplilearn SkillUp
 
 ### 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: https://www.linkedin.com/in/swethadataanalyst/
 - GitHub: https://github.com/swetha646
+- Portfolio : swetha-data-analytics-portfolio.vercel.app
 
 Thanks for visiting my profile! 😊

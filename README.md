@@ -28,6 +28,5 @@ I'm passionate about exploring data, discovering meaningful insights, and creati
 
 - LinkedIn: https://www.linkedin.com/in/swethadataanalyst/
 - GitHub: https://github.com/swetha646
-- Portfolio : swetha-data-analytics-portfolio.vercel.app
-
+- Portfolio : https://swetha-data-analytics-portfolio.vercel.app
 Thanks for visiting my profile! 😊

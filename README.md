@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**swetha646/swetha646** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Swetha P! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | B.Tech CSE Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about exploring data, discovering meaningful insights, and creating interactive dashboards to support better decision-making.
+
+### 💻 Technical Skills
+
+- **Programming:** Python, Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **BI Tools:** Power BI, Tableau
+- **Other Tools:** Excel, SQL, Jupyter Notebook, VS Code
+
+### 📊 Featured Projects
+
+- **Customer Churn Analysis:** Interactive Power BI dashboards using IBM Telco Customer Churn dataset.
+- **House Price Analysis:** Exploratory Data Analysis using Python, Pandas and visualization libraries.
+- **Excel Data Analysis:** Data cleaning, analysis and visualization using Excel.
+- **AWAAZ:** AI-powered blogging application with voice and NLP integration.
+
+### 📜 Certifications
+
+- Python for Data Analysis – Simplilearn SkillUp
+
+### 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL here.
+- GitHub: https://github.com/swetha646
+
+Thanks for visiting my profile! 😊
